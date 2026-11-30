@@ -1,4 +1,10 @@
 -- Proyecto: Ventas_Tech_DB (TechStore)
+
+-- Creamos la base de datos (solo si todavía no existe)
+IF DB_ID('Ventas_Tech_DB') IS NULL
+    CREATE DATABASE Ventas_Tech_DB;
+
+-- Le pedimos que use esa base de datos
 USE Ventas_Tech_DB;
 
 -- Sección 1 — DROP TABLES
